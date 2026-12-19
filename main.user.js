@@ -4,7 +4,7 @@
 // @version      3.10.3
 // @description  缓存部分Api请求结果以提升速度减少WAF几率
 // @author       鬼影233
-// @license      MIT
+// @license      MITNC-1.0
 // @match        zh.moegirl.org.cn/*
 // @match        mzh.moegirl.org.cn/*
 // @match        mobile.moegirl.org.cn/*
